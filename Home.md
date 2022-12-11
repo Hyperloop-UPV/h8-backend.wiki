@@ -15,7 +15,7 @@ Our backend has the following objectives:
 
 The backend takes all the data that the Pod generates and translates it to a format we can handle from other tools (like a webpage for the GUI or using the generated log files to extract detailed info of the Pod operation) and sends to the Pod orders to controll its behaviour (levitate, accelerate, brake, etc.).
 
-### Notes:
+### Notes
 
 This repo currently has 3 different revisions of the backend, this documentation relates to the latest one (DEV-70 onwards)
 The term _Backend_ and _Back_ will be used interchangeably to refer to the same thing: this project.
